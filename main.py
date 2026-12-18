@@ -7,8 +7,8 @@ One short message, ending with a period, written to
 from pathlib import Path
 
 TEXT = (
-    "u up? Good — your elbow's in my face, your dream kicked me "
-    "twice, and I'm filing for a softer human."
+    "u up? Good — eight hours under your head, and you still "
+    "call the mattress 'the comfy one.'"
 )
 
 
