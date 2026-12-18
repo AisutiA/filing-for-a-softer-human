@@ -13,6 +13,7 @@ TEXT = (
 
 
 def main() -> None:
+    # Sent at midnight, read at midnight: one line, final period.
     path = Path("/output/entry.txt")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(TEXT, encoding="utf-8")
